@@ -1,0 +1,5 @@
+id,name,category_id,description,syntax,screenshot
+1,dir,1,"Показує вміст папки","dir [шлях] [/a] [/s]",
+2,ipconfig,2,"Показує налаштування мережевих адаптерів","ipconfig [/all] [/release] [/renew]",
+3,ping,2,"Перевіряє доступність вузла та час відповіді.","ping [-n кількість] адреса",
+5,chkdsk,4,"Перевіряє диск на помилки","Перевіряє диск на помилки",command_6b0db70f9ba8f2.72046003.png
